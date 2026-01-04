@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Segoe UI;
+    background: #0f0f1a;
+    color: #fff
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh
+}
+
+.auth-card {
+    background: #1b1b2f;
+    padding: 40px;
+    border-radius: 16px;
+    width: 350px;
+    text-align: center
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: none
+}
+
+button {
+    background: #6a5cff;
+    color: #fff;
+    font-weight: bold
+}
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    background: #14142b;
+    padding: 20px
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none
+}
+
+.main-content {
+    margin-left: 220px;
+    padding: 30px
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px
+}
+
+.card {
+    background: #23234a;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #333
+}
+
+.password-box {
+    position: relative
+}
+
+.password-box span {
+    position: absolute;
+    right: 15px;
+    top: 35%;
+    cursor: pointer
+}
+
+.error {
+    background: #3b1d2a;
+    padding: 10px;
+    border-radius: 8px
+}
+
+.center-table tr,
+.center-table td {
+    text-align: center;
+}
